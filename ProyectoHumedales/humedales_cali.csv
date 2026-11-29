@@ -1,0 +1,29 @@
+# FORMATO HUMEDAL: HUMEDAL, Nombre, Direccion, Estado Conservacion
+# FORMATO AVE:     AVE, Nombre, Cantidad, Tamano, Amenaza, Color, Migratoria, Alimentacion, Habitat
+# FORMATO FAUNA:   FAUNA, Nombre, Cantidad, Tamano, Amenaza, Clase, Dieta, Actividad, Peligrosa
+# FORMATO FLORA:   FLORA, Nombre, Cantidad, Tamano, Amenaza, Tipo Planta, Nativa, Altura(m), Uso Ecologico
+
+HUMEDAL, El Pondaje, Comuna 13 - Barrio El Pondaje, Regular
+AVE, Garza Blanca, 25, Grande, Sin amenaza, Blanco, false, Piscivora, Orilla
+FAUNA, Iguana Verde, 12, Mediano, Sin amenaza, Reptil, Herbivoro, Diurno, false
+FLORA, Buchon de Agua, 100, Pequeno, Sin amenaza, Acuatica, false, 0.5, Oxigenacion
+
+HUMEDAL, Charco Azul, Av. Ciudad de Cali con Cra 24, Regular
+AVE, Pato Guiriri, 18, Mediano, Sin amenaza, Cafe y negro, true, Omnivora, Juncal
+FLORA, Junco, 80, Mediano, Sin amenaza, Acuatica, true, 1.5, Retencion de suelo
+
+HUMEDAL, Isaias Duarte Cancino, Calle 96 No. 28E3-02, Critico
+FAUNA, Rana Platanera, 15, Pequeno, Vulnerable, Anfibio, Insectivoro, Nocturno, false
+FLORA, Totora, 60, Mediano, Sin amenaza, Acuatica, true, 2.0, Filtracion de agua
+
+HUMEDAL, La Babilla - Zanjon del Burro, Av. Canasgordas - Ciudad Jardin, Bueno
+FAUNA, Babilla, 8, Grande, Sin amenaza, Reptil, Carnivoro, Nocturno, true
+AVE, Martin Pescador, 10, Pequeno, Sin amenaza, Azul y blanco, false, Piscivora, Ramas sobre agua
+
+HUMEDAL, Ecoparque Lago de las Garzas, Cra 127 con Calle 16A - Pance, Bueno
+AVE, Garza Real, 30, Grande, Sin amenaza, Blanco, false, Piscivora, Copa de arbol
+FAUNA, Guatin, 9, Mediano, Sin amenaza, Mamifero, Herbivoro, Diurno, false
+FLORA, Guadua, 45, Grande, Sin amenaza, Arbol, true, 15.0, Proteccion de ribera
+
+HUMEDAL, Canasgordas, Av. Canasgordas, Bueno
+FLORA, Saman, 12, Grande, Sin amenaza, Arbol, true, 20.0, Sombra y refugio
